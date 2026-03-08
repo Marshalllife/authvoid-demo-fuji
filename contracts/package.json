@@ -1,0 +1,16 @@
+{
+  "name": "authvoid-contracts",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "compile": "npx hardhat compile",
+    "deploy:fuji": "npx hardhat run scripts/deploy.cjs --network fuji",
+    "deploy:local": "npx hardhat run scripts/deploy.cjs --network hardhat"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-ethers": "^3.0.8",
+    "dotenv": "^16.4.7",
+    "ethers": "^6.13.4",
+    "hardhat": "^2.22.17"
+  }
+}
